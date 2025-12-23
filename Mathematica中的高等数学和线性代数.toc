@@ -1,0 +1,69 @@
+\contentsline {section}{\nonumberline 引言}{4}{section*.3}%
+\contentsline {subsection}{\nonumberline 什么是 Mathematica？}{4}{subsection*.5}%
+\contentsline {section}{\nonumberline 基础内容}{4}{section*.7}%
+\contentsline {subsection}{\nonumberline 基本运算}{4}{subsection*.9}%
+\contentsline {subsection}{\nonumberline 数学常数}{5}{subsection*.11}%
+\contentsline {subsection}{\nonumberline 基本函数}{5}{subsection*.13}%
+\contentsline {subsection}{\nonumberline 高精度计算 \texttt {N}}{5}{subsection*.15}%
+\contentsline {subsection}{\nonumberline 表达式操作}{6}{subsection*.17}%
+\contentsline {subsubsection}{\nonumberline 化简 \texttt {Simplify}，\texttt {FullSimplify} 与 \texttt {RootReduce}}{6}{subsubsection*.19}%
+\contentsline {subsubsection}{\nonumberline 因式分解 \texttt {Factor}}{6}{subsubsection*.21}%
+\contentsline {subsubsection}{\nonumberline 多项式最大公因子 \texttt {PolynomialGCD}}{7}{subsubsection*.23}%
+\contentsline {subsection}{\nonumberline 定义函数}{8}{subsection*.25}%
+\contentsline {subsection}{\nonumberline 绘图函数}{8}{subsection*.27}%
+\contentsline {subsubsection}{\nonumberline \texttt {Plot}}{8}{subsubsection*.29}%
+\contentsline {subsubsection}{\nonumberline \texttt {ListPlot}，\texttt {ListLinePlot} 与 \texttt {Table}}{9}{subsubsection*.31}%
+\contentsline {subsubsection}{\nonumberline \texttt {ParametricPlot}}{11}{subsubsection*.33}%
+\contentsline {subsubsection}{\nonumberline \texttt {ContourPlot}}{13}{subsubsection*.35}%
+\contentsline {subsubsection}{\nonumberline 3D 绘图}{14}{subsubsection*.37}%
+\contentsline {section}{\nonumberline 高等数学}{14}{section*.39}%
+\contentsline {subsection}{\nonumberline 函数性质}{14}{subsection*.41}%
+\contentsline {subsection}{\nonumberline 求和与求积 \texttt {Sum} 与 \texttt {Product}}{16}{subsection*.43}%
+\contentsline {subsection}{\nonumberline 极限 \texttt {Limit}}{17}{subsection*.45}%
+\contentsline {subsubsection}{\nonumberline 带方向的极限}{17}{subsubsection*.47}%
+\contentsline {subsubsection}{\nonumberline 渐进近似 \texttt {Asymptotic}}{18}{subsubsection*.49}%
+\contentsline {subsection}{\nonumberline 偏导数 \texttt {D}}{18}{subsection*.51}%
+\contentsline {subsection}{\nonumberline 级数展开 \texttt {Series}}{19}{subsection*.53}%
+\contentsline {subsection}{\nonumberline 积分 \texttt {Integrate}}{19}{subsection*.55}%
+\contentsline {subsection}{\nonumberline （数值）解（微分）方程组 \texttt {Solve}，\texttt {NSolve}，\texttt {DSolve} 与 \texttt {NDSolve}}{19}{subsection*.57}%
+\contentsline {subsection}{\nonumberline 约化 \texttt {Reduce}}{20}{subsection*.59}%
+\contentsline {section}{\nonumberline 线性代数}{20}{section*.61}%
+\contentsline {subsection}{\nonumberline 向量与矩阵的基本操作}{21}{subsection*.63}%
+\contentsline {subsubsection}{\nonumberline 加法，减法与数乘}{21}{subsubsection*.65}%
+\contentsline {subsubsection}{\nonumberline 转置 \texttt {Transpose}}{21}{subsubsection*.67}%
+\contentsline {subsubsection}{\nonumberline 共轭转置 \texttt {ConjugateTranspose}}{22}{subsubsection*.69}%
+\contentsline {subsubsection}{\nonumberline 对称矩阵判定 \texttt {SymmetricMatrixQ} 与 \texttt {AntisymmetricMatrixQ}}{22}{subsubsection*.71}%
+\contentsline {subsubsection}{\nonumberline 埃尔米特矩阵判定 \texttt {HermitianMatrixQ} 与 \texttt {AntihermitianMatrixQ}}{22}{subsubsection*.73}%
+\contentsline {subsubsection}{\nonumberline 迹 \texttt {Tr}}{22}{subsubsection*.75}%
+\contentsline {subsection}{\nonumberline 矩阵乘法/点积 \texttt {.} 或 \texttt {Dot}}{22}{subsection*.77}%
+\contentsline {subsubsection}{\nonumberline 埃尔米特内积}{23}{subsubsection*.79}%
+\contentsline {subsubsection}{\nonumberline 矩阵幂 \texttt {MatrixPower}}{23}{subsubsection*.81}%
+\contentsline {subsubsection}{\nonumberline 单位矩阵 \texttt {IdentityMatrix}}{24}{subsubsection*.83}%
+\contentsline {subsubsection}{\nonumberline 对角矩阵 \texttt {DiagonalMatrix}}{24}{subsubsection*.85}%
+\contentsline {subsection}{\nonumberline 解线性方程组 \texttt {LinearSolve}}{24}{subsection*.87}%
+\contentsline {subsection}{\nonumberline 行约化 \texttt {RowReduce}}{24}{subsection*.89}%
+\contentsline {subsection}{\nonumberline 矩阵秩 \texttt {MatrixRank}}{25}{subsection*.91}%
+\contentsline {subsection}{\nonumberline 矩阵逆 \texttt {Inverse}}{26}{subsection*.93}%
+\contentsline {subsubsection}{\nonumberline 伪逆 \texttt {PseudoInverse}}{26}{subsubsection*.95}%
+\contentsline {subsection}{\nonumberline 零空间/解空间/核 \texttt {NullSpace}}{27}{subsection*.97}%
+\contentsline {subsection}{\nonumberline 行列式 \texttt {Det}}{27}{subsection*.99}%
+\contentsline {subsection}{\nonumberline 伴随矩阵 \texttt {Adjugate}}{28}{subsection*.101}%
+\contentsline {subsection}{\nonumberline 正交基 \texttt {Orthogonalize}}{28}{subsection*.103}%
+\contentsline {subsection}{\nonumberline QR 分解 \texttt {QRDecomposition}}{30}{subsection*.105}%
+\contentsline {subsection}{\nonumberline 正交矩阵判定 \texttt {OrthogonalMatrixQ}}{32}{subsection*.107}%
+\contentsline {subsection}{\nonumberline 酉矩阵判定 \texttt {UnitaryMatrixQ}}{32}{subsection*.109}%
+\contentsline {subsection}{\nonumberline Cholesky 分解 \texttt {CholeskyDecomposition}}{33}{subsection*.111}%
+\contentsline {subsubsection}{\nonumberline （半）正定/负定矩阵判定 \texttt {PositiveDefiniteMatrixQ}，\texttt {NegativeDefiniteMatrixQ} 与相应的 \texttt {Semi} 版本}{34}{subsubsection*.113}%
+\contentsline {subsection}{\nonumberline LU分解 \texttt {LUDecomposition}}{35}{subsection*.115}%
+\contentsline {subsection}{\nonumberline 平面变换矩阵}{35}{subsection*.117}%
+\contentsline {subsection}{\nonumberline 特征值与特征向量 \texttt {Eigenvalues}，\texttt {Eigenvectors} 与 \texttt {Eigensystem}}{36}{subsection*.119}%
+\contentsline {subsubsection}{\nonumberline 可对角化矩阵判定 \texttt {DiagonalizableMatrixQ}}{39}{subsubsection*.121}%
+\contentsline {subsection}{\nonumberline 特征多项式 \texttt {CharacteristicPolynomial}}{39}{subsection*.123}%
+\contentsline {subsection}{\nonumberline 极小多项式 \texttt {MatrixMinimalPolynomial}}{40}{subsection*.125}%
+\contentsline {subsection}{\nonumberline 最小二乘法拟合 \texttt {Fit}}{41}{subsection*.127}%
+\contentsline {subsection}{\nonumberline 奇异值 \texttt {SingularValueList}}{42}{subsection*.129}%
+\contentsline {subsection}{\nonumberline 奇异值分解 \texttt {SingularValueDecomposition}}{42}{subsection*.131}%
+\contentsline {subsection}{\nonumberline 傅立叶矩阵 \texttt {FourierMatrix}}{42}{subsection*.133}%
+\contentsline {subsubsection}{\nonumberline 离散傅里叶变换与逆变换 \texttt {Fourier} 与 \texttt {InverseFourier}}{42}{subsubsection*.135}%
+\contentsline {section}{\nonumberline 实用内容}{43}{section*.137}%
+\providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 
